@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#1C162E"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#C9B3F5" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-weight="700" font-size="24" letter-spacing="-0.03em" fill="#F5F1EB">IC</text>
+</svg>
